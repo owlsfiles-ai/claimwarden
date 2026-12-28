@@ -1,5 +1,15 @@
 # ClaimWarden — برهان
 
+<!-- downloads:start -->
+## ⬇️ التحميل | Download
+
+- [claimwarden-0.3.1-py3-none-any.whl](https://github.com/owlsfiles-ai/claimwarden/releases/download/v0.3.1/claimwarden-0.3.1-py3-none-any.whl)
+- [claimwarden-0.3.1.pyz](https://github.com/owlsfiles-ai/claimwarden/releases/download/v0.3.1/claimwarden-0.3.1.pyz)
+- [claimwarden-0.3.1.tgz](https://github.com/owlsfiles-ai/claimwarden/releases/download/v0.3.1/claimwarden-0.3.1.tgz)
+- [صفحة الإصدارات | All releases](https://github.com/owlsfiles-ai/claimwarden/releases)
+<!-- downloads:end -->
+
+
 **English** · [العربية](README.ar.md) · [Español](README.es.md) · [Français](README.fr.md) — the summaries are abridged; this file is the full document.
 
 **A silent-failure guard for long-running agents: no claim passes
